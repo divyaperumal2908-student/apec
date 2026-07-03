@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Box</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      text-align: center;
+    }
+
+    h1 {
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      width: 300px;
+      padding: 12px;
+      border-radius: 25px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 25px;
+      margin-left: 10px;
+      background: #ff4b1f;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #e63e17;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>Search Anything</h1>
+
+    <!-- FORMSPREE FORM -->
+    <form action="https://formspree.io/f/mojopzja" method="POST">
+      
+      <input type="text" name="search_query" placeholder="Type something..." required>
+
+      <button type="submit">Search</button>
+
+    </form>
+  </div>
+
+</body>
+</html>
